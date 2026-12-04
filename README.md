@@ -18,6 +18,10 @@ To load the base in Zsh, add this line to `~/.zshrc`:
 source "${XDG_CONFIG_HOME:-$HOME/.config}/dotfiles/zsh.zsh"
 ```
 
+Install [Oh My Zsh](https://ohmyz.sh/) to load the `git` and `battery` plugins. The base uses `~/.oh-my-zsh` unless you set `ZSH` before you load it. Install [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode) under `${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-vi-mode` to use that plugin. If the plugin is absent, the base uses Zsh's built-in vi mode.
+
+To use the base's plugin list, replace your existing Oh My Zsh startup block with the source line above. Oh My Zsh gives update reminders, and Starship sets the prompt when installed.
+
 To load the base in Bash, add this line to `~/.bashrc`:
 
 ```bash
