@@ -10,7 +10,7 @@ Keep the checkout in a fixed location. From the checkout, run:
 ./install.sh
 ```
 
-The script creates links under `$XDG_CONFIG_HOME` or `~/.config`. It reports and keeps files that already exist. Fish, Starship, Jujutsu, and Herdr use their app paths. Install the apps you use separately.
+The script creates links under `$XDG_CONFIG_HOME` or `~/.config`. It also links global Codex guidance under `$CODEX_HOME` or `~/.codex`. It reports and keeps files that already exist. Fish, Starship, Jujutsu, Herdr, and Codex use their app paths. Install the apps you use separately.
 
 To load the base in Zsh, add this line to `~/.zshrc`:
 
