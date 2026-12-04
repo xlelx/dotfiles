@@ -1,0 +1,23 @@
+# shellcheck shell=sh
+
+command -v nvim >/dev/null 2>&1 && alias vim='nvim'
+command -v rg >/dev/null 2>&1 && alias grep='rg'
+command -v bat >/dev/null 2>&1 && alias cat='bat'
+command -v eza >/dev/null 2>&1 && alias ls='eza'
+
+alias gi='git init'
+alias gs='git status -sbu'
+alias gco='git checkout'
+alias gcob='git checkout -b'
+alias gp='git push'
+alias gm='git merge'
+alias ga='git add .'
+alias gcm='git commit -m'
+alias gca='git commit --amend'
+alias gpl='git pull'
+alias gst='git stash'
+alias gstl='git stash list'
+alias glg='git log --graph --oneline --decorate --all'
+alias grbi='git rebase -i'
+alias grbc='git rebase --continue'
+alias grba='git rebase --abort'

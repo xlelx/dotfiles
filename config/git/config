@@ -1,0 +1,11 @@
+[core]
+	editor = nvim
+[init]
+	defaultBranch = main
+[fetch]
+	prune = true
+[push]
+	default = simple
+	autoSetupRemote = true
+[pull]
+	rebase = false
